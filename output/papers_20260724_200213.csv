@@ -1,0 +1,51 @@
+openalex_id,doi,title,publication_year,publication_date,cited_by_count,open_access_is_oa,type,language,ingested_at
+W10000,10.1000/xyz0000,Distributed Systems: A Comprehensive Study on Scalable Architectures (Vol. 0),2023,2023-05-21,125,1,article,en,2023-06-15T09:00:00+00:00
+W10001,10.1000/xyz0001,Natural Language Processing: A Comprehensive Study on Scalable Frameworks (Vol. 1),2023,2023-01-17,15,1,article,en,2023-06-15T09:00:00+00:00
+W10002,10.1000/xyz0002,Machine Learning: A Comprehensive Study on Scalable Systems (Vol. 2),2023,2023-11-29,359,0,conference-paper,en,2023-06-15T09:00:00+00:00
+W10003,10.1000/xyz0003,Machine Learning: A Comprehensive Study on Scalable Approaches (Vol. 3),2023,2023-12-24,216,1,article,en,2023-06-15T09:00:00+00:00
+W10004,10.1000/xyz0004,Data Engineering: A Comprehensive Study on Scalable Architectures (Vol. 4),2023,2023-02-17,194,0,article,en,2023-06-15T09:00:00+00:00
+W10005,10.1000/xyz0005,Distributed Systems: A Comprehensive Study on Scalable Frameworks (Vol. 5),2023,2023-08-24,274,1,article,de,2023-06-15T09:00:00+00:00
+W10006,10.1000/xyz0006,Computer Vision: A Comprehensive Study on Scalable Systems (Vol. 6),2023,2023-07-05,295,1,article,en,2023-06-15T09:00:00+00:00
+W10007,10.1000/xyz0007,Data Engineering: A Comprehensive Study on Scalable Approaches (Vol. 7),2023,2023-04-30,51,0,conference-paper,en,2023-06-15T09:00:00+00:00
+W10008,10.1000/xyz0008,Cloud Computing: A Comprehensive Study on Scalable Architectures (Vol. 8),2023,2023-07-01,107,1,article,en,2023-06-15T09:00:00+00:00
+W10009,10.1000/xyz0009,Natural Language Processing: A Comprehensive Study on Scalable Frameworks (Vol. 9),2023,2023-07-14,138,1,article,en,2023-06-15T09:00:00+00:00
+W10010,10.1000/xyz0010,Cloud Computing: A Comprehensive Study on Scalable Systems (Vol. 10),2023,2023-07-25,137,0,article,en,2023-06-15T09:00:00+00:00
+W10011,10.1000/xyz0011,Natural Language Processing: A Comprehensive Study on Scalable Approaches (Vol. 11),2023,2023-07-22,329,0,conference-paper,en,2023-06-15T09:00:00+00:00
+W10012,10.1000/xyz0012,Distributed Systems: A Comprehensive Study on Scalable Architectures (Vol. 12),2023,2023-10-15,275,0,article,fr,2023-06-15T09:00:00+00:00
+W10013,10.1000/xyz0013,Machine Learning: A Comprehensive Study on Scalable Frameworks (Vol. 13),2023,2023-03-12,260,1,conference-paper,en,2023-06-15T09:00:00+00:00
+W10014,10.1000/xyz0014,Distributed Systems: A Comprehensive Study on Scalable Systems (Vol. 14),2023,2023-03-23,348,1,conference-paper,fr,2023-06-15T09:00:00+00:00
+W10015,10.1000/xyz0015,Computer Vision: A Comprehensive Study on Scalable Approaches (Vol. 15),2023,2023-08-28,270,1,article,fr,2023-06-15T09:00:00+00:00
+W10016,10.1000/xyz0016,Computer Vision: A Comprehensive Study on Scalable Architectures (Vol. 16),2023,2023-05-17,393,0,article,en,2023-06-15T09:00:00+00:00
+W10017,10.1000/xyz0017,Natural Language Processing: A Comprehensive Study on Scalable Frameworks (Vol. 17),2023,2023-01-02,369,1,article,fr,2023-06-15T09:00:00+00:00
+W10018,10.1000/xyz0018,Cloud Computing: A Comprehensive Study on Scalable Systems (Vol. 18),2023,2023-11-24,259,0,article,en,2023-06-15T09:00:00+00:00
+W10019,10.1000/xyz0019,Computer Vision: A Comprehensive Study on Scalable Approaches (Vol. 19),2023,2023-01-01,306,1,article,de,2023-06-15T09:00:00+00:00
+W10020,10.1000/xyz0020,Cloud Computing: A Comprehensive Study on Scalable Architectures (Vol. 20),2023,2023-05-03,29,1,article,fr,2023-06-15T09:00:00+00:00
+W10021,10.1000/xyz0021,Natural Language Processing: A Comprehensive Study on Scalable Frameworks (Vol. 21),2023,2023-02-05,389,0,article,en,2023-06-15T09:00:00+00:00
+W10022,10.1000/xyz0022,Computer Vision: A Comprehensive Study on Scalable Systems (Vol. 22),2023,2023-11-07,216,1,article,fr,2023-06-15T09:00:00+00:00
+W10023,10.1000/xyz0023,Distributed Systems: A Comprehensive Study on Scalable Approaches (Vol. 23),2023,2023-11-29,191,0,conference-paper,fr,2023-06-15T09:00:00+00:00
+W10024,10.1000/xyz0024,Machine Learning: A Comprehensive Study on Scalable Architectures (Vol. 24),2023,2023-02-02,173,1,article,fr,2023-06-15T09:00:00+00:00
+W10025,10.1000/xyz0025,Data Engineering: A Comprehensive Study on Scalable Frameworks (Vol. 25),2023,2023-12-29,323,1,article,en,2023-06-15T09:00:00+00:00
+W10026,10.1000/xyz0026,Data Engineering: A Comprehensive Study on Scalable Systems (Vol. 26),2023,2023-09-21,121,1,article,de,2023-06-15T09:00:00+00:00
+W10027,10.1000/xyz0027,Computer Vision: A Comprehensive Study on Scalable Approaches (Vol. 27),2023,2023-10-23,242,0,article,de,2023-06-15T09:00:00+00:00
+W10028,10.1000/xyz0028,Data Engineering: A Comprehensive Study on Scalable Architectures (Vol. 28),2023,2023-12-04,220,0,article,de,2023-06-15T09:00:00+00:00
+W10029,10.1000/xyz0029,Data Engineering: A Comprehensive Study on Scalable Frameworks (Vol. 29),2023,2023-12-11,334,0,article,en,2023-06-15T09:00:00+00:00
+W10030,10.1000/xyz0030,Machine Learning: A Comprehensive Study on Scalable Systems (Vol. 30),2023,2023-04-09,97,0,conference-paper,en,2023-06-15T09:00:00+00:00
+W10031,10.1000/xyz0031,Natural Language Processing: A Comprehensive Study on Scalable Approaches (Vol. 31),2023,2023-05-08,38,1,conference-paper,fr,2023-06-15T09:00:00+00:00
+W10032,10.1000/xyz0032,Computer Vision: A Comprehensive Study on Scalable Architectures (Vol. 32),2023,2023-01-08,47,0,article,en,2023-06-15T09:00:00+00:00
+W10033,10.1000/xyz0033,Machine Learning: A Comprehensive Study on Scalable Frameworks (Vol. 33),2023,2023-07-25,30,1,article,de,2023-06-15T09:00:00+00:00
+W10034,10.1000/xyz0034,Natural Language Processing: A Comprehensive Study on Scalable Systems (Vol. 34),2023,2023-05-27,216,1,conference-paper,en,2023-06-15T09:00:00+00:00
+W10035,10.1000/xyz0035,Data Engineering: A Comprehensive Study on Scalable Approaches (Vol. 35),2023,2023-10-24,376,1,article,en,2023-06-15T09:00:00+00:00
+W10036,10.1000/xyz0036,Natural Language Processing: A Comprehensive Study on Scalable Architectures (Vol. 36),2023,2023-09-15,271,1,article,en,2023-06-15T09:00:00+00:00
+W10037,10.1000/xyz0037,Computer Vision: A Comprehensive Study on Scalable Frameworks (Vol. 37),2023,2023-02-04,345,1,article,de,2023-06-15T09:00:00+00:00
+W10038,10.1000/xyz0038,Computer Vision: A Comprehensive Study on Scalable Systems (Vol. 38),2023,2023-01-21,317,0,article,de,2023-06-15T09:00:00+00:00
+W10039,10.1000/xyz0039,Distributed Systems: A Comprehensive Study on Scalable Approaches (Vol. 39),2023,2023-06-10,122,1,article,de,2023-06-15T09:00:00+00:00
+W10040,10.1000/xyz0040,Cloud Computing: A Comprehensive Study on Scalable Architectures (Vol. 40),2023,2023-02-07,4,1,conference-paper,fr,2023-06-15T09:00:00+00:00
+W10041,10.1000/xyz0041,Machine Learning: A Comprehensive Study on Scalable Frameworks (Vol. 41),2023,2023-09-17,135,1,article,en,2023-06-15T09:00:00+00:00
+W10042,10.1000/xyz0042,Cloud Computing: A Comprehensive Study on Scalable Systems (Vol. 42),2023,2023-03-22,224,1,article,fr,2023-06-15T09:00:00+00:00
+W10043,10.1000/xyz0043,Data Engineering: A Comprehensive Study on Scalable Approaches (Vol. 43),2023,2023-03-10,135,1,article,en,2023-06-15T09:00:00+00:00
+W10044,10.1000/xyz0044,Computer Vision: A Comprehensive Study on Scalable Architectures (Vol. 44),2023,2023-04-18,367,0,article,en,2023-06-15T09:00:00+00:00
+W10045,10.1000/xyz0045,Data Engineering: A Comprehensive Study on Scalable Frameworks (Vol. 45),2023,2023-02-17,324,1,conference-paper,en,2023-06-15T09:00:00+00:00
+W10046,10.1000/xyz0046,Machine Learning: A Comprehensive Study on Scalable Systems (Vol. 46),2023,2023-11-23,134,0,article,de,2023-06-15T09:00:00+00:00
+W10047,10.1000/xyz0047,Data Engineering: A Comprehensive Study on Scalable Approaches (Vol. 47),2023,2023-12-20,76,1,article,en,2023-06-15T09:00:00+00:00
+W10048,10.1000/xyz0048,Data Engineering: A Comprehensive Study on Scalable Architectures (Vol. 48),2023,2023-06-07,186,1,article,en,2023-06-15T09:00:00+00:00
+W10049,10.1000/xyz0049,Data Engineering: A Comprehensive Study on Scalable Frameworks (Vol. 49),2023,2023-07-01,399,1,conference-paper,fr,2023-06-15T09:00:00+00:00
